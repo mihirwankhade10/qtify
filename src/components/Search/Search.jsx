@@ -64,6 +64,7 @@ const Search = ({ albums = [] }) => {
               className={styles.dropdownItem}
               onClick={() => handleSelect(album)}
               role="option"
+              aria-selected={false}
             >
               <svg
                 width="16"
