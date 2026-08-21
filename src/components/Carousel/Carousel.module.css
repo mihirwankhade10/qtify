@@ -1,0 +1,14 @@
+.carouselWrapper {
+  position: relative;
+  width: 100%;
+  padding: 0 4px;
+}
+
+.swiper {
+  width: 100%;
+  padding: 4px 0;
+}
+
+.slide {
+  width: auto !important;
+}

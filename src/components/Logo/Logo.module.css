@@ -1,0 +1,9 @@
+.logoLink {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 67px;
+  height: auto;
+}
